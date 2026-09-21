@@ -1,0 +1,3 @@
+- [ ] Build the CivicSeva accessible homepage and interactive service search
+- [ ] Add route metadata and the Civic Pop design tokens
+- [ ] Verify the preview at desktop and mobile sizes
