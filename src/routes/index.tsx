@@ -165,14 +165,14 @@ function Index() {
                 ["বাং", "Bengali"],
               ].map(([code, label]) => (
                 <button
-                  key={code}
+                  key={code ?? "language"}
                   type="button"
-                  aria-label={`Use ${label}`}
+                  aria-label={`Use ${label ?? "language"}`}
                   aria-pressed={language === code}
-                  onClick={() => setLanguage(code)}
+                  onClick={() => code && setLanguage(code)}
                   className={`civic-focus rounded-full px-3 py-1.5 text-xs font-bold ${language === code ? "bg-ink text-cream" : "text-ink/60 hover:bg-surface"}`}
                 >
-                  {code}
+                  {code ?? "EN"}
                 </button>
               ))}
             </div>
